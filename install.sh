@@ -212,7 +212,7 @@ const { exec } = require('child_process');
 const fs = require('fs');
 
 const app = express();
-const PORT = 3001;
+const PORT = 8080;
 const LOG_FILE = '/var/log/udp-api.log';
 
 function writeLog(message) {
